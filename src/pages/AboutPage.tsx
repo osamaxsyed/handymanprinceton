@@ -7,8 +7,8 @@ const AboutPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="About Princeton Handyman | Osama Syed, Central Jersey Home Services LLC"
-        description="Princeton Handyman is run by Osama Syed of Central Jersey Home Services LLC, a licensed and insured NJ home improvement contractor (NJ HIC #13VH13918800) doing flat-rate repairs across Princeton and Mercer County."
+        title="About Osama Syed | Central Jersey Home Services LLC"
+        description="Company background and licensing for Osama Syed and Central Jersey Home Services LLC. Registered, bonded, and insured NJ contractor, NJ HIC #13VH13918800."
         canonical="/about"
       />
       <Header />

@@ -36,13 +36,16 @@ const staticPages = [
   { url: '/careers', priority: '0.6', changefreq: 'monthly', entry: P('Careers') },
 ];
 
-// Generate location pages
-const locationPages = locations.map(location => ({
-  url: `/service-areas/${location.slug}`,
-  priority: location.priority.toString(),
-  changefreq: 'monthly',
-  entry: P('LocationPage'),
-}));
+// Generate location pages (/service-areas/princeton stays accessible for users
+// with noindex,follow so it never cannibalizes '/' on Princeton head terms)
+const locationPages = locations
+  .filter(location => location.slug !== 'princeton')
+  .map(location => ({
+    url: `/service-areas/${location.slug}`,
+    priority: location.priority.toString(),
+    changefreq: 'monthly',
+    entry: P('LocationPage'),
+  }));
 
 // Service-location pages: only the combos that were in the previous live
 // sitemap (the ones that had earned impressions) are indexable; everything

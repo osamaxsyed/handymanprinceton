@@ -83,9 +83,9 @@ const TermsOfService = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Terms of Service | Princeton Handyman"
-        description="The terms that apply when you hire Princeton Handyman: services offered, flat-rate pricing and deposits, the one-year labor warranty, texting terms, cancellations, and insurance."
+        description="The terms that apply to Princeton Handyman repair services in Princeton and Mercer County NJ: pricing, deposits, warranty, and text messaging."
         canonical="/terms"
-        robots="noindex, follow"
+        noindex
       />
       <Header />
 

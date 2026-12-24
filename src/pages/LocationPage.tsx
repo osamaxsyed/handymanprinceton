@@ -53,9 +53,14 @@ const LocationPage = () => {
   }
 
   const depth = (townDepth as Record<string, TownDepth>)[locationData.slug];
+  const isHomeTown = locationData.slug === "princeton";
 
-  const pageTitle = `Handyman in ${locationData.name}, NJ | $345 Flat-Rate Visit | Princeton Handyman`;
-  const pageDescription = `Licensed handyman for ${locationData.name} homes: doors, drywall, fixtures, decks, tile and the rest of the list. One flat $345 visit, price settled before we start. NJ HIC #13VH13918800. Text (609) 303-8627.`;
+  const pageTitle = isHomeTown
+    ? "Princeton Neighborhoods, ZIP Codes & Local Housing Guide"
+    : `Handyman in ${locationData.name}, NJ | $345 Flat-Rate Visit | Princeton Handyman`;
+  const pageDescription = isHomeTown
+    ? "Local housing context, ZIP codes (08540, 08542, 08544), and NJ maintenance rules for Princeton homes. Book flat-rate repairs on our main page."
+    : `Licensed handyman for ${locationData.name} homes: doors, drywall, fixtures, decks, tile and the rest of the list. One flat $345 visit, price settled before we start. NJ HIC #13VH13918800. Text (609) 303-8627.`;
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -72,6 +77,7 @@ const LocationPage = () => {
       <Helmet>
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
+        {isHomeTown && <meta name="robots" content="noindex, follow" />}
         <link rel="canonical" href={`https://handymanprinceton.com/service-areas/${locationData.slug}`} />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
@@ -103,9 +109,19 @@ const LocationPage = () => {
               {locationData.state} • {locationData.county}
             </div>
             <h1 className="brutalist-headline text-4xl md:text-7xl text-background mb-6 leading-[0.95]">
-              Handyman.
-              <br />
-              <span className="text-background/70">{locationData.name}, NJ.</span>
+              {isHomeTown ? (
+                <>
+                  Princeton Neighborhoods.
+                  <br />
+                  <span className="text-background/70">ZIP Codes &amp; Local Housing Guide.</span>
+                </>
+              ) : (
+                <>
+                  Handyman.
+                  <br />
+                  <span className="text-background/70">{locationData.name}, NJ.</span>
+                </>
+              )}
             </h1>
             <p className="font-body text-lg md:text-xl text-background/85 max-w-2xl mb-10 border-l-4 border-background pl-5">
               <Link to="/" className="underline decoration-2 underline-offset-4 text-inherit">Princeton Handyman</Link> serves {locationData.name} with flat-rate repairs.{" "}

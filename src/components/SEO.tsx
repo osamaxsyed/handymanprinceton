@@ -7,6 +7,7 @@ interface SEOProps {
   ogImage?: string;
   keywords?: string;
   robots?: string;
+  noindex?: boolean;
 }
 
 const SEO = ({
@@ -15,17 +16,19 @@ const SEO = ({
   canonical,
   ogImage = "https://handymanprinceton.com/og-image.jpg",
   keywords,
-  robots
+  robots,
+  noindex
 }: SEOProps) => {
   const baseUrl = "https://handymanprinceton.com";
   const fullCanonical = canonical ? `${baseUrl}${canonical}` : baseUrl;
+  const robotsContent = robots ?? (noindex ? "noindex, follow" : undefined);
 
   return (
     <Helmet>
       <title>{title}</title>
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
-      {robots && <meta name="robots" content={robots} />}
+      {robotsContent && <meta name="robots" content={robotsContent} />}
       <link rel="canonical" href={fullCanonical} />
 
       {/* Open Graph */}

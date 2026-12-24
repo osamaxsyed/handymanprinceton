@@ -39,8 +39,8 @@ const CommercialHandyman = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Commercial Handyman in Princeton NJ | Offices, Medical, Retail"
-        description="Punch lists, drywall, doors, and fixture mounting for offices, medical suites, and shops in Princeton and Mercer County. Evening and weekend slots. NJ HIC #13VH13918800."
+        title="Commercial Handyman Services Princeton NJ | Flat-Rate, COI"
+        description="Commercial handyman services in Princeton NJ: offices, medical suites, and retail. Flat-rate punch lists, after-hours slots, COI ready. NJ HIC #13VH13918800."
         canonical="/commercial-handyman"
       />
       <Header />

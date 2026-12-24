@@ -174,13 +174,13 @@ export const coreServices: CoreService[] = [
     name: "TV Mounting & Assembly",
     short: "TVs anchored into framing, flat-pack furniture built, mirrors, shelves, blinds, and curtain rods hung straight.",
     eyebrow: "Core Service",
-    h1: "TV Mounting, Assembly & Hanging.",
+    h1: "TV Mounting Service & Assembly.",
     h1Sub: "Princeton & Mercer County, NJ.",
     intro:
       "Nearly all of this fits inside one $345 visit. We find the framing, pick anchors that suit the wall (plaster and lath in older houses, drywall in newer ones), build the flat-pack with no leftover hardware, and hang everything level on the first try. Stack the boxes in the room they belong in and leave the rest to us.",
-    seoTitle: "TV Mounting & Furniture Assembly in Princeton NJ | $345 Flat-Rate Visit",
+    seoTitle: "TV Mounting Service in Princeton NJ | $345 Flat-Rate Visit",
     seoDescription:
-      "TV mounting into studs or masonry, cable concealment, IKEA and flat-pack assembly, grills, shelving, mirrors, blinds and curtain rods. One flat price in Princeton, West Windsor, Plainsboro and Mercer County NJ.",
+      "TV mounting service in Princeton NJ: anchored into studs or masonry, cords hidden, plus shelving and assembly. $345 flat-rate visit. NJ HIC #13VH13918800.",
     included: [
       "TVs mounted on drywall, plaster, or brick, anchored into studs or masonry",
       "Fixed, tilting, and articulating mounts, yours or ours",

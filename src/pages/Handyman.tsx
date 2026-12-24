@@ -13,8 +13,8 @@ const Handyman = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Handyman Services in Princeton NJ | $345 Flat-Rate Visit, No Hourly Meter"
-        description="A $345 visit covers up to two hours of repairs: doors, drywall, fixtures, mounts, the whole list. Princeton, West Windsor, Plainsboro, Lawrence, Montgomery. NJ HIC #13VH13918800."
+        title="$345 Flat-Rate Home Repair Visit & Punch Lists | Mercer NJ"
+        description="Clear your home repair punch list in one $345 flat-rate visit (up to 2 hours). Bigger jobs get one written price before we start. NJ HIC #13VH13918800."
         canonical="/handyman"
       />
       <Header />
@@ -22,11 +22,11 @@ const Handyman = () => {
         {/* Hero */}
         <section className="bg-foreground text-background heavy-border-b py-20 md:py-28">
           <div className="w-full max-w-6xl mx-auto px-6 md:px-10">
-            <div className="brutalist-section-eyebrow text-background/70">Repairs & Small Projects</div>
+            <div className="brutalist-section-eyebrow text-background/70">Flat-Rate Visit &amp; Punch Lists</div>
             <h1 className="brutalist-headline text-4xl md:text-7xl text-background mb-6 leading-[0.95]">
-              Handyman Services.
+              $345 Flat-Rate Home Repair Visit.
               <br />
-              <span className="text-background/70">Princeton &amp; Mercer County.</span>
+              <span className="text-background/70">Punch Lists &amp; Small Projects.</span>
             </h1>
             <p className="font-body text-lg md:text-xl text-background/85 max-w-2xl mb-10 border-l-4 border-background pl-5">
               <Link to="/" className="underline decoration-2 underline-offset-4 text-inherit">Princeton Handyman</Link> clears

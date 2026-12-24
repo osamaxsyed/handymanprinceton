@@ -176,6 +176,15 @@ services.forEach((service, si) => {
 });
 
 // Location pages
+const locationSeoOverrides = {
+  princeton: {
+    title: 'Princeton Neighborhoods, ZIP Codes & Local Housing Guide',
+    description:
+      'Local housing context, ZIP codes (08540, 08542, 08544), and NJ maintenance rules for Princeton homes. Book flat-rate repairs on our main page.',
+    noindex: true,
+  },
+};
+
 locations.forEach((location, li) => {
   const url = `/service-areas/${location.slug}`;
   const titles = [
@@ -188,8 +197,9 @@ locations.forEach((location, li) => {
     `Your ${location.name} handyman for repairs, carpentry, mounting, and the to-do list. Flat prices, our own crew, no hourly meter. Call (609) 303-8627.`,
     `Home repairs for ${location.name} homeowners at one agreed price. Registered and insured, NJ HIC #13VH13918800. Nothing starts until the number is settled.`,
   ];
-  const title = titles[li % titles.length];
-  const description = descriptions[li % descriptions.length];
+  const override = locationSeoOverrides[location.slug];
+  const title = override?.title ?? titles[li % titles.length];
+  const description = override?.description ?? descriptions[li % descriptions.length];
 
   const breadcrumb = buildBreadcrumbList([
     { name: 'Home', item: SITE },
@@ -197,7 +207,8 @@ locations.forEach((location, li) => {
     { name: location.name, item: `${SITE}${url}` },
   ]);
 
-  const html = generateHtml(title, description, url, [breadcrumb], renderRoute(url));
+  let html = generateHtml(title, description, url, [breadcrumb], renderRoute(url));
+  if (override?.noindex) html = addNoindex(html);
   const pageDir = join(distDir, 'service-areas', location.slug);
   ensureDir(pageDir);
   writeFileSync(join(pageDir, 'index.html'), html, 'utf8');
@@ -227,9 +238,9 @@ generatedCount++;
 const standalonePages = [
   {
     slug: 'handyman',
-    title: 'Handyman Services in Princeton NJ | $345 Flat-Rate Visit, No Hourly Meter',
+    title: '$345 Flat-Rate Home Repair Visit & Punch Lists | Mercer NJ',
     description:
-      'A $345 visit covers up to two hours of repairs: doors, drywall, fixtures, mounts, the whole list. Princeton, West Windsor, Plainsboro, Lawrence, Montgomery. NJ HIC #13VH13918800.',
+      'Clear your home repair punch list in one $345 flat-rate visit (up to 2 hours). Bigger jobs get one written price before we start. NJ HIC #13VH13918800.',
   },
   {
     slug: 'doors',
@@ -239,9 +250,9 @@ const standalonePages = [
   },
   {
     slug: 'tv-mounting',
-    title: 'TV Mounting & Furniture Assembly in Princeton NJ | $345 Flat-Rate Visit',
+    title: 'TV Mounting Service in Princeton NJ | $345 Flat-Rate Visit',
     description:
-      'TV mounting into studs or masonry, cable concealment, IKEA and flat-pack assembly, grills, shelving, mirrors, blinds and curtain rods. One flat price in Princeton, West Windsor, Plainsboro and Mercer County NJ.',
+      'TV mounting service in Princeton NJ: anchored into studs or masonry, cords hidden, plus shelving and assembly. $345 flat-rate visit. NJ HIC #13VH13918800.',
   },
   {
     slug: 'deck-fence-repair',
@@ -275,9 +286,9 @@ const standalonePages = [
   },
   {
     slug: 'commercial-handyman',
-    title: 'Commercial Handyman in Princeton & Mercer County NJ | Offices, Medical Suites',
+    title: 'Commercial Handyman Services Princeton NJ | Flat-Rate, COI',
     description:
-      'Punch lists, drywall, doors, and fixture swaps for offices, medical practices, and small retail around Princeton and Route 1. Evenings and weekends available. NJ HIC #13VH13918800.',
+      'Commercial handyman services in Princeton NJ: offices, medical suites, and retail. Flat-rate punch lists, after-hours slots, COI ready. NJ HIC #13VH13918800.',
   },
   {
     slug: 'property-managers',
@@ -287,9 +298,9 @@ const standalonePages = [
   },
   {
     slug: 'carpentry',
-    title: 'Small-Job Carpenter in Princeton NJ | Trim, Shelving, Railings, Rot Repair',
+    title: 'Carpentry, Cabinet & Trim Repair in Princeton NJ | Small Jobs',
     description:
-      'The carpenter who takes the small jobs: casing, baseboard, built-in shelving, loose railings, rotted trim, doors. Princeton, West Windsor, Lawrence, Montgomery NJ. NJ HIC #13VH13918800.',
+      'Cabinet doors, hinges, drawers, and frames repaired alongside trim, shelving, and rot work in Princeton NJ. $345 flat-rate visit. NJ HIC #13VH13918800.',
   },
   {
     slug: 'drywall-repair',
@@ -323,9 +334,9 @@ const standalonePages = [
   },
   {
     slug: 'about',
-    title: 'About Princeton Handyman | Central Jersey Home Services LLC',
+    title: 'About Osama Syed | Central Jersey Home Services LLC',
     description:
-      'Princeton Handyman is run by Osama Syed under Central Jersey Home Services LLC, a registered, bonded, and insured NJ contractor. Flat-rate small-job repairs for Princeton and Mercer County. NJ HIC #13VH13918800.',
+      'Company background and licensing for Osama Syed and Central Jersey Home Services LLC. Registered, bonded, and insured NJ contractor, NJ HIC #13VH13918800.',
   },
   {
     slug: 'faq',

@@ -9,6 +9,11 @@ import { Link } from "react-router-dom";
 
 const faqs = [
   {
+    question: "What cabinet repairs do you handle?",
+    answer:
+      "Loose or sagging cabinet doors, stripped hinge screws, soft-close hinge replacements, sticking drawers, broken drawer glides, and split cabinet frames or face trim. Most kitchen and vanity cabinet fixes fit inside one $345 flat-rate visit. We do not do full kitchen cabinet refacing or sprayed refinishing.",
+  },
+  {
     question: "What does small carpentry work cost around Princeton?",
     answer:
       "A loose stair rail, a run of damaged baseboard, or a single built-in shelf fits the $345 Visit, which covers up to 2 hours of general repairs. Longer builds are priced as a whole, with one written number agreed before we schedule. You never hear the number after the saw is already running.",
@@ -39,8 +44,8 @@ const Carpentry = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Carpentry & Trim Repair in Princeton NJ | Small Jobs Welcome"
-        description="Casing, baseboard, shelving, railings, rot repair, and doors from a carpenter who takes small jobs. Princeton, West Windsor, Lawrence, Montgomery NJ. NJ HIC #13VH13918800."
+        title="Carpentry, Cabinet & Trim Repair in Princeton NJ | Small Jobs"
+        description="Cabinet doors, hinges, drawers, and frames repaired alongside trim, shelving, and rot work in Princeton NJ. $345 flat-rate visit. NJ HIC #13VH13918800."
         canonical="/carpentry"
       />
       <Header />
@@ -50,17 +55,18 @@ const Carpentry = () => {
           <div className="w-full max-w-6xl mx-auto px-6 md:px-10">
             <div className="brutalist-section-eyebrow text-background/70">
               <Hammer className="inline h-3 w-3 mr-2" />
-              No Job Too Small
+              Small-Job Carpentry &amp; Cabinet Repair
             </div>
             <h1 className="brutalist-headline text-4xl md:text-7xl text-background mb-6 leading-[0.95]">
-              Carpentry.
+              Carpentry, Cabinet &amp; Trim Repair.
               <br />
-              <span className="text-background/70">For the Jobs Nobody Else Will Quote.</span>
+              <span className="text-background/70">For the Small Jobs Nobody Else Quotes.</span>
             </h1>
             <p className="font-body text-lg md:text-xl text-background/85 max-w-2xl mb-10 border-l-4 border-background pl-5">
-              <Link to="/" className="underline decoration-2 underline-offset-4 text-inherit">Princeton Handyman</Link> does
-              the trim, shelving, railing, rot, and door work that bigger contractors pass on, for
-              homes in Princeton, Lawrence Township, West Windsor, Montgomery, and Pennington.
+              <Link to="/" className="underline decoration-2 underline-offset-4 text-inherit">Princeton Handyman</Link> repairs
+              kitchen and bath cabinet doors, hinges, drawers, and frames alongside trim, shelving,
+              railings, rot, and door work for homes in Princeton, Lawrence Township, West Windsor,
+              Montgomery, and Pennington.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href={site.smsHref} className="brutalist-cta">
@@ -79,18 +85,18 @@ const Carpentry = () => {
           <div className="w-full max-w-6xl mx-auto px-6 md:px-10">
             <div className="brutalist-section-eyebrow">Scope</div>
             <h2 className="brutalist-headline text-3xl md:text-5xl text-foreground mb-10">
-              Carpentry We Take On.
+              Cabinet &amp; Carpentry Repairs We Take On.
             </h2>
             <div className="grid md:grid-cols-2 gap-3">
               {[
+                "Kitchen and bath cabinet doors realigned, re-hung, and soft-close hinges replaced",
+                "Sticking cabinet drawers, broken glides, and cracked cabinet frames repaired",
                 "Baseboard, casing, and crown repaired or replaced to match",
                 "Built-in shelving for pantries, closets, and garages",
                 "Banisters and stair rails tightened back into framing",
                 "Exterior trim and door frames with rot cut out and rebuilt",
                 "Doors trimmed, planed, and rehung so they close",
-                "Cabinet frames, drawers, and furniture joints repaired",
-                "Deck boards and railings swapped",
-                "Window sills, stools, and aprons replaced",
+                "Deck boards, railings, and window sills repaired or replaced",
               ].map((f) => (
                 <div key={f} className="bento-card bg-background p-5 flex items-start gap-3">
                   <CheckCircle2 className="h-5 w-5 text-foreground flex-shrink-0 mt-0.5" />

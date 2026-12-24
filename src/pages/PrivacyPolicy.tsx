@@ -66,9 +66,9 @@ const PrivacyPolicy = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Privacy Policy | Princeton Handyman"
-        description="How Princeton Handyman handles the personal information you share with us: what we collect, how it is used, how texting consent is protected, and the choices you have."
+        description="How Princeton Handyman collects, uses, and protects the information you share with us, including your phone number and text-message consent."
         canonical="/privacy"
-        robots="noindex, follow"
+        noindex
       />
       <Header />
 
