@@ -68,6 +68,7 @@ const PrivacyPolicy = () => {
         title="Privacy Policy | Princeton Handyman"
         description="How Princeton Handyman handles the personal information you share with us: what we collect, how it is used, how texting consent is protected, and the choices you have."
         canonical="/privacy"
+        robots="noindex, follow"
       />
       <Header />
 

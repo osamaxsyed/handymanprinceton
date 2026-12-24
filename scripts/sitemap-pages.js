@@ -34,8 +34,6 @@ const staticPages = [
   { url: '/faq', priority: '0.7', changefreq: 'monthly', entry: P('FAQPage') },
   { url: '/service-areas', priority: '0.9', changefreq: 'monthly', entry: P('ServiceAreasPage') },
   { url: '/careers', priority: '0.6', changefreq: 'monthly', entry: P('Careers') },
-  { url: '/privacy', priority: '0.3', changefreq: 'yearly', entry: P('PrivacyPolicy') },
-  { url: '/terms', priority: '0.3', changefreq: 'yearly', entry: P('TermsOfService') },
 ];
 
 // Generate location pages

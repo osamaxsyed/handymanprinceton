@@ -127,18 +127,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://handymanprinceton.com/privacy</loc>
-    <lastmod>2026-09-27T02:37:04-04:00</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://handymanprinceton.com/terms</loc>
-    <lastmod>2026-10-15T06:22:56-04:00</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
     <loc>https://handymanprinceton.com/service-areas/princeton</loc>
     <lastmod>2026-10-15T06:22:56-04:00</lastmod>
     <changefreq>monthly</changefreq>

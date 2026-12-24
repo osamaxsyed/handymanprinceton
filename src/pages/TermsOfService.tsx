@@ -85,6 +85,7 @@ const TermsOfService = () => {
         title="Terms of Service | Princeton Handyman"
         description="The terms that apply when you hire Princeton Handyman: services offered, flat-rate pricing and deposits, the one-year labor warranty, texting terms, cancellations, and insurance."
         canonical="/terms"
+        robots="noindex, follow"
       />
       <Header />
 

@@ -6,6 +6,7 @@ interface SEOProps {
   canonical?: string;
   ogImage?: string;
   keywords?: string;
+  robots?: string;
 }
 
 const SEO = ({
@@ -13,7 +14,8 @@ const SEO = ({
   description = "Licensed handyman for Princeton and Mercer County NJ: drywall, doors, TV mounting, decks, trim, tile and caulk. $345 visit covers up to 2 hours, price settled before we start. NJ HIC #13VH13918800.",
   canonical,
   ogImage = "https://handymanprinceton.com/og-image.jpg",
-  keywords
+  keywords,
+  robots
 }: SEOProps) => {
   const baseUrl = "https://handymanprinceton.com";
   const fullCanonical = canonical ? `${baseUrl}${canonical}` : baseUrl;
@@ -23,6 +25,7 @@ const SEO = ({
       <title>{title}</title>
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
+      {robots && <meta name="robots" content={robots} />}
       <link rel="canonical" href={fullCanonical} />
 
       {/* Open Graph */}

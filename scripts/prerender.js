@@ -143,9 +143,11 @@ const INDEXED_COMBOS = new Set([
   'fence-repair/south-brunswick',
   'fence-repair/princeton',
 ]);
-const NOINDEX_STANDALONES = new Set([]);
+const NOINDEX_STANDALONES = new Set(['privacy', 'terms']);
 const addNoindex = (html) =>
-  html.replace('</title>', '</title>\n    <meta name="robots" content="noindex, follow" />');
+  /<meta name="robots"/.test(html)
+    ? html.replace(/<meta name="robots" content=".*?"/, '<meta name="robots" content="noindex, follow"')
+    : html.replace('</title>', '</title>\n    <meta name="robots" content="noindex, follow" />');
 
 let generatedCount = 0;
 
