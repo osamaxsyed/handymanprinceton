@@ -18,6 +18,7 @@ const Sitemap = () => {
       category: "Main Pages",
       links: [
         { name: "Home", path: "/" },
+        { name: "Ceiling & Popcorn Ceiling Repair", path: "/ceiling-repair" },
         { name: "Grab Bar Installation", path: "/grab-bar-installation" },
         { name: "Shower Doors", path: "/shower-doors" },
         { name: "Backsplash", path: "/backsplash" },
@@ -39,6 +40,7 @@ const Sitemap = () => {
         { name: "Lawrence Township, NJ", path: "/service-areas/lawrence-township" },
         { name: "Montgomery, NJ", path: "/service-areas/montgomery" },
         { name: "Pennington, NJ", path: "/service-areas/pennington" },
+        { name: "Hopewell Township, NJ", path: "/service-areas/hopewell-township" },
         { name: "South Brunswick, NJ", path: "/service-areas/south-brunswick" },
         { name: "Cranbury, NJ", path: "/service-areas/cranbury" },
         { name: "East Windsor, NJ", path: "/service-areas/east-windsor" },
@@ -59,7 +61,7 @@ const Sitemap = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Sitemap | Princeton Handyman"
-        description="Every page on handymanprinceton.com in one place: the nine core services, bigger jobs, the ten Mercer County area towns we serve, and the legal pages."
+        description="Every page on handymanprinceton.com in one place: core services, ceiling repair, eleven Mercer County area towns, and company info."
         canonical="/sitemap"
       />
       <Header />

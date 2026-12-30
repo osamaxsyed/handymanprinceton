@@ -7,8 +7,8 @@ const FAQPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Handyman FAQ for Princeton NJ | Pricing, Towns, What We Fix"
-        description="Straight answers on how the $345 flat-rate visit works, which Princeton and Mercer County towns we cover, what repairs we take on, deposits, and the one-year labor warranty from Princeton Handyman."
+        title="Pricing, Warranty & Scheduling FAQ | Central NJ Home Repairs"
+        description="Answers on our $345 flat-rate visit, 50% deposit, NJ permit rules, one-year labor warranty, and Mercer County scheduling before you book."
         canonical="/faq"
       />
       <Header />

@@ -41,8 +41,8 @@ const StorageSheds = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Shed Assembly & Repair in Princeton NJ | Level Base, Doors That Close"
-        description="Kit shed assembly, gravel or paver bases, and repairs to doors, roofs, and sunken corners. One written price in Princeton, Montgomery, West Windsor, Lawrence NJ. NJ HIC #13VH13918800."
+        title="Storage Shed Assembly & Repair in Princeton NJ | Level Base"
+        description="Prefab shed assembly, gravel/paver base prep & shed repairs in Princeton, Hopewell, Montgomery & West Windsor NJ. One written price. NJ HIC #13VH13918800."
         canonical="/storage-sheds"
       />
       <Header />
@@ -101,6 +101,22 @@ const StorageSheds = () => {
                 </div>
               ))}
             </div>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mt-8 max-w-3xl">
+              We build hand-leveled gravel pads, paver bases, and pressure-treated frames on
+              reasonably level ground—we do not bring in heavy earthmoving machinery. If a sloped or
+              wet yard in Princeton or Mercer County needs machine yard grading, drainage lines,
+              French drains, or excavation site prep before a shed goes in, a local site-work crew
+              like{" "}
+              <a
+                href="https://princetonexcavation.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-2 underline-offset-4 text-foreground"
+              >
+                Princeton Excavation
+              </a>{" "}
+              handles heavy drainage, yard grading, and excavation site prep first.
+            </p>
           </div>
         </section>
 

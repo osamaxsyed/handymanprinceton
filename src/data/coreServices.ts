@@ -35,6 +35,7 @@ export const CORE_TOWNS = [
   { name: "Pennington", slug: "pennington" },
 ] as const;
 export const EXTENDED_TOWNS = [
+  { name: "Hopewell Township", slug: "hopewell-township" },
   { name: "South Brunswick", slug: "south-brunswick" },
   { name: "Cranbury", slug: "cranbury" },
   { name: "East Windsor", slug: "east-windsor" },
@@ -237,9 +238,9 @@ export const coreServices: CoreService[] = [
     h1Sub: "Princeton & Mercer County, NJ.",
     intro:
       "Most decks in West Windsor and Plainsboro were built in the same ten-year window and they are failing the same way: a handful of soft boards, a rail that moves when you lean on it, a gate that drags. That is repair work, not replacement. One to three days, one written price, half down to hold the date, the balance when it is done.",
-    seoTitle: "Deck & Fence Repair in Princeton NJ | Boards, Railings, Posts, Gates, Stain",
+    seoTitle: "Deck & Fence Repair Princeton NJ | $345 Flat-Rate Visit",
     seoDescription:
-      "Deck board replacement, railing and stair fixes, cleaning and staining, fence post resets, panel and gate repair. Written price up front in Princeton, West Windsor, Lawrence, Plainsboro NJ. NJ HIC #13VH13918800.",
+      "Deck board replacement, railings, stairs, staining, fence posts & gate repair in Princeton & Mercer County NJ. $345 minimum visit. NJ HIC #13VH13918800.",
     included: [
       "Soft or split deck boards replaced, whole surfaces re-decked",
       "Railings tightened, replaced, or brought up to code height",
@@ -517,6 +518,7 @@ export const coreServices: CoreService[] = [
 // Jobs that run 1 to 3 days. Still one written price, 50% deposit to hold the date, balance on completion.
 // No draws, no permits.
 export const biggerJobs = [
+  { name: "Ceiling & Popcorn Ceiling Repair", href: "/ceiling-repair", days: "1-2 days" },
   { name: "Kitchen & Bath Backsplash", href: "/backsplash", days: "1-2 days" },
   { name: "Storage Shed Assembly & Repair", href: "/storage-sheds", days: "1-2 days" },
   { name: "Multi-Room Drywall Repair", href: "/drywall-repair", days: "2-3 days" },

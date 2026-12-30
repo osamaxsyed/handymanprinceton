@@ -1,4 +1,5 @@
 import { Phone, Mail } from "lucide-react";
+import { Link } from "react-router-dom";
 import { CORE_TOWNS, EXTENDED_TOWNS, townNames } from "@/data/coreServices";
 import { site } from "@/data/site";
 
@@ -30,7 +31,11 @@ const FAQ = () => {
             <span className="text-background/70">Answered Plainly.</span>
           </h1>
           <p className="font-body text-lg md:text-xl text-background/85 max-w-2xl border-l-4 border-background pl-5">
-            Pricing, scheduling, towns, and what happens on the day. Anything not covered here, call and ask.
+            Pricing, scheduling, towns, and what happens on the day. Ready to request a quote? Start on our{" "}
+            <Link to="/" className="underline decoration-2 underline-offset-4 text-background">
+              Princeton handyman home page
+            </Link>
+            .
           </p>
         </div>
       </section>

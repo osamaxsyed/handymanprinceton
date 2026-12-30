@@ -26,6 +26,7 @@ const staticPages = [
   { url: '/painting-touch-ups', priority: '0.8', changefreq: 'monthly', entry: P('CoreServicePage') },
   { url: '/home-maintenance', priority: '0.8', changefreq: 'monthly', entry: P('CoreServicePage') },
   { url: '/drywall-repair', priority: '0.8', changefreq: 'monthly', entry: P('DrywallRepair') },
+  { url: '/ceiling-repair', priority: '0.8', changefreq: 'monthly', entry: P('CeilingRepair') },
   { url: '/storage-sheds', priority: '0.7', changefreq: 'monthly', entry: P('StorageSheds') },
   { url: '/grab-bar-installation', priority: '0.9', changefreq: 'monthly', entry: P('GrabBarInstallation') },
   { url: '/shower-doors', priority: '0.8', changefreq: 'monthly', entry: P('ShowerDoors') },

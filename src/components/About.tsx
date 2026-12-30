@@ -24,7 +24,7 @@ const About = () => {
           <p className="font-body text-lg md:text-xl text-background/85 max-w-2xl border-l-4 border-background pl-5 mb-8">
             Registered, bonded, and insured NJ home improvement contractor ({site.license}). Looking to check flat-rate pricing or book a repair visit? Start on our{" "}
             <Link to="/" className="underline decoration-2 underline-offset-4 text-background">
-              home page
+              Princeton handyman home page
             </Link>
             .
           </p>

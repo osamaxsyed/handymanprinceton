@@ -16,10 +16,11 @@ const SERVICES = [
 ];
 
 const BIGGER = [
+  { href: "/ceiling-repair", name: "Ceiling & popcorn ceiling repair", days: "one or two days" },
   { href: "/backsplash", name: "Backsplash tile, kitchen or bath", days: "one or two days" },
   { href: "/storage-sheds", name: "Shed kits built or repaired", days: "one or two days" },
   { href: "/drywall-repair", name: "Drywall across several rooms", days: "two or three days" },
-  { href: "/deck-fence-repair", name: "Deck boards resurfaced and stained", days: "one to three days" },
+  { href: "/deck-fence-repair", name: "Deck repair, resurfacing & staining", days: "one to three days" },
 ];
 
 const NOT_OURS = [

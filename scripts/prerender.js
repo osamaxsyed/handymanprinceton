@@ -115,7 +115,7 @@ const serviceLocationDescription = (service, location, variant) => {
 
 const serviceLocationTitle = (service, location, variant) => {
   const templates = [
-    `${service.name} in ${location.name}, NJ | ${BRAND}`,
+    `${service.name} in ${location.name}, NJ | Flat-Rate Contractor`,
     `${service.name} ${location.name} NJ | Flat-Rate, Licensed`,
     `${location.name} ${service.name} | Registered NJ Contractor`,
   ];
@@ -183,19 +183,24 @@ const locationSeoOverrides = {
       'Local housing context, ZIP codes (08540, 08542, 08544), and NJ maintenance rules for Princeton homes. Book flat-rate repairs on our main page.',
     noindex: true,
   },
+  'hopewell-township': {
+    title: 'Handyman in Hopewell Township, NJ | $345 Flat-Rate Visit',
+    description:
+      'Licensed handyman in Hopewell Township, NJ (Titusville, Brandon Farms & 08560/08534). Doors, drywall, decks & punch lists from $345. NJ HIC #13VH13918800.',
+  },
 };
 
 locations.forEach((location, li) => {
   const url = `/service-areas/${location.slug}`;
   const titles = [
-    `Flat-Rate Handyman in ${location.name}, NJ | ${BRAND}`,
+    `Handyman in ${location.name}, NJ | $345 Flat-Rate Visit`,
     `${location.name} NJ Handyman | Doors, Drywall, Decks, Mounting`,
-    `Handyman Services ${location.name} NJ | $345 Visit, Licensed & Insured`,
+    `Handyman Services ${location.name} NJ | $345 Visit, Licensed`,
   ];
   const descriptions = [
-    `Doors, drywall, TV mounting, decks, trim, and the small-repair list in ${location.name}, NJ. $345 flat-rate visit, price fixed up front. NJ HIC #13VH13918800.`,
-    `Your ${location.name} handyman for repairs, carpentry, mounting, and the to-do list. Flat prices, our own crew, no hourly meter. Call (609) 303-8627.`,
-    `Home repairs for ${location.name} homeowners at one agreed price. Registered and insured, NJ HIC #13VH13918800. Nothing starts until the number is settled.`,
+    `Doors, drywall, TV mounting, decks, trim, and small repairs in ${location.name}, NJ. $345 flat-rate visit, price fixed up front. NJ HIC #13VH13918800.`,
+    `Local handyman in ${location.name}, NJ for repairs, carpentry, mounting, and punch lists. Flat prices, no hourly meter. Call (609) 303-8627.`,
+    `Home repairs for ${location.name}, NJ homeowners at one agreed price. Registered and insured, NJ HIC #13VH13918800. $345 minimum, 1-yr warranty.`,
   ];
   const override = locationSeoOverrides[location.slug];
   const title = override?.title ?? titles[li % titles.length];
@@ -221,8 +226,8 @@ const serviceAreasBreadcrumb = buildBreadcrumbList([
   { name: 'Service Areas', item: `${SITE}/service-areas` },
 ]);
 const serviceAreasHtml = generateHtml(
-  `Towns We Serve | ${BRAND} - Princeton & Mercer County NJ`,
-  'Flat-rate handyman for Princeton, West Windsor, Plainsboro, Lawrence Township, Montgomery, Pennington, and the towns around them. $345 visit, price fixed before we start.',
+  'Mercer County Towns We Serve | Route 1 & Central NJ Coverage',
+  'Coverage map for Mercer County and nearby towns: West Windsor, Plainsboro, Lawrence, Hopewell Township, Pennington, Montgomery & more. $345 minimum.',
   '/service-areas',
   [serviceAreasBreadcrumb],
   renderRoute('/service-areas'),
@@ -256,9 +261,9 @@ const standalonePages = [
   },
   {
     slug: 'deck-fence-repair',
-    title: 'Deck & Fence Repair in Princeton NJ | Boards, Railings, Posts, Gates, Stain',
+    title: 'Deck & Fence Repair Princeton NJ | $345 Flat-Rate Visit',
     description:
-      'Deck board replacement, railing and stair fixes, cleaning and staining, fence post resets, panel and gate repair. Written price up front in Princeton, West Windsor, Lawrence, Plainsboro NJ. NJ HIC #13VH13918800.',
+      'Deck board replacement, railings, stairs, staining, fence posts & gate repair in Princeton & Mercer County NJ. $345 minimum visit. NJ HIC #13VH13918800.',
   },
   {
     slug: 'tile-grout-caulk',
@@ -304,15 +309,21 @@ const standalonePages = [
   },
   {
     slug: 'drywall-repair',
-    title: 'Drywall & Plaster Repair in Princeton NJ | Patches That Disappear',
+    title: 'Drywall & Plaster Repair in Princeton NJ | Patches & Cracks',
     description:
-      'Holes, cracks, water damage, ceilings, and plaster in older homes, taped and blended so the repair vanishes under paint. Princeton, West Windsor, Plainsboro, Lawrence NJ. NJ HIC #13VH13918800.',
+      'Holes, settling cracks, water damage, and older plaster taped and blended in Princeton, West Windsor, Hopewell & Lawrence NJ. $345 min. NJ HIC #13VH13918800.',
+  },
+  {
+    slug: 'ceiling-repair',
+    title: 'Ceiling & Popcorn Ceiling Repair Princeton NJ | Flat-Rate',
+    description:
+      'Water-damaged ceilings, sagging drywall, plaster cracks & popcorn ceiling patching in Princeton & Mercer County NJ. $345 minimum. NJ HIC #13VH13918800.',
   },
   {
     slug: 'storage-sheds',
-    title: 'Storage Shed Assembly & Repair in Princeton NJ | Level Base, Doors That Close',
+    title: 'Storage Shed Assembly & Repair in Princeton NJ | Level Base',
     description:
-      'Prefab shed assembly, gravel or paver base prep, and shed repairs in Princeton, Montgomery, West Windsor, and Mercer County NJ. One written price. NJ HIC #13VH13918800.',
+      'Prefab shed assembly, gravel/paver base prep & shed repairs in Princeton, Hopewell, Montgomery & West Windsor NJ. One written price. NJ HIC #13VH13918800.',
   },
   {
     slug: 'grab-bar-installation',
@@ -340,9 +351,9 @@ const standalonePages = [
   },
   {
     slug: 'faq',
-    title: 'FAQ | Princeton Handyman Pricing, Scheduling & Service Area',
+    title: 'Pricing, Warranty & Scheduling FAQ | Central NJ Home Repairs',
     description:
-      'Straight answers on flat-rate pricing, deposits, warranty, which towns we cover, and what happens on the day. Princeton Handyman, Mercer County NJ.',
+      'Answers on our $345 flat-rate visit, 50% deposit, NJ permit rules, one-year labor warranty, and Mercer County scheduling before you book.',
   },
   {
     slug: 'careers',

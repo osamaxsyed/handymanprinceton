@@ -11,8 +11,8 @@ interface SEOProps {
 }
 
 const SEO = ({
-  title = "Princeton Handyman | Flat-Rate Home Repairs, $345 Visit",
-  description = "Licensed handyman for Princeton and Mercer County NJ: drywall, doors, TV mounting, decks, trim, tile and caulk. $345 visit covers up to 2 hours, price settled before we start. NJ HIC #13VH13918800.",
+  title = "Handyman Princeton NJ | Flat-Rate Home Repairs, $345 Visit",
+  description = "Licensed handyman in Princeton, NJ for doors, drywall, ceilings, trim & punch lists. $345 flat-rate visit (up to 2 hrs), 1-yr warranty. NJ HIC #13VH13918800.",
   canonical,
   ogImage = "https://handymanprinceton.com/og-image.jpg",
   keywords,

@@ -39,8 +39,8 @@ const DrywallRepair = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Drywall Repair in Princeton NJ | Patches, Cracks, Ceilings"
-        description="Holes, cracks, water damage, and ceilings taped and blended so the repair disappears. Princeton, West Windsor, Plainsboro, Lawrence Township. NJ HIC #13VH13918800."
+        title="Drywall & Plaster Repair in Princeton NJ | Patches & Cracks"
+        description="Holes, settling cracks, water damage, and older plaster taped and blended in Princeton, West Windsor, Hopewell & Lawrence NJ. $345 min. NJ HIC #13VH13918800."
         canonical="/drywall-repair"
       />
       <Header />
@@ -126,19 +126,33 @@ const DrywallRepair = () => {
               Town pages for two of the places we patch most, and the same flat price anywhere else in Mercer County.
             </p>
             <div className="grid md:grid-cols-2 gap-3">
-              <Link to="/drywall-repair/princeton" className="bento-card bg-background p-6 group">
+              <Link to="/ceiling-repair" className="bento-card bg-background p-6 group">
                 <h3 className="brutalist-headline text-lg text-foreground mb-2 flex items-center justify-between">
-                  Drywall Repair in Princeton
+                  Ceiling &amp; Popcorn Ceiling Repair
                   <ArrowRight className="h-4 w-4 opacity-0 group-hover:opacity-100 transition-opacity" />
                 </h3>
+                <p className="font-body text-sm text-muted-foreground">
+                  Water-stained ceilings, sagging sheetrock, plaster cracks, and popcorn texture patching.
+                </p>
               </Link>
               <Link to="/drywall-repair/robbinsville" className="bento-card bg-background p-6 group">
                 <h3 className="brutalist-headline text-lg text-foreground mb-2 flex items-center justify-between">
                   Drywall Repair in Robbinsville
                   <ArrowRight className="h-4 w-4 opacity-0 group-hover:opacity-100 transition-opacity" />
                 </h3>
+                <p className="font-body text-sm text-muted-foreground">
+                  Nail pops, corner cracks, and doorknob holes across Robbinsville Township.
+                </p>
               </Link>
             </div>
+            <p className="font-body text-base text-muted-foreground leading-relaxed mt-8 max-w-3xl">
+              Dealing with a stained ceiling, sagging drywall seam, or popcorn texture repair after
+              a leak? See our dedicated{" "}
+              <Link to="/ceiling-repair" className="underline decoration-2 underline-offset-4 text-foreground">
+                ceiling and popcorn ceiling repair page
+              </Link>{" "}
+              for scope, pre-1980 safety rules, and flat pricing.
+            </p>
           </div>
         </section>
 

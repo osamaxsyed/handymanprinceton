@@ -5,19 +5,17 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { MapPin, Phone, ArrowRight } from "lucide-react";
 import locations from "@/data/locations.json";
-import services from "@/data/services.json";
+import { coreServices } from "@/data/coreServices";
 
 const ServiceAreasPage = () => {
   const sortedLocations = [...locations].sort((a, b) => b.priority - a.priority);
-  const featuredServices = services.slice(0, 8);
 
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Towns We Serve | Princeton Handyman, Mercer County NJ"
-        description="Flat-rate handyman visits in Princeton, West Windsor, Plainsboro, Lawrence Township, Montgomery, Pennington, South Brunswick, Cranbury, East Windsor, and Robbinsville. $345 visit, price fixed before we start."
+        title="Mercer County Towns We Serve | Route 1 & Central NJ Coverage"
+        description="Coverage map for Mercer County and nearby towns: West Windsor, Plainsboro, Lawrence, Hopewell Township, Pennington, Montgomery & more. $345 minimum."
         canonical="/service-areas"
-        keywords="handyman Princeton NJ, handyman West Windsor, Plainsboro handyman, Lawrence Township repairs, Mercer County home repairs"
       />
       <Header />
 
@@ -29,10 +27,14 @@ const ServiceAreasPage = () => {
             <h1 className="brutalist-headline text-4xl md:text-7xl text-background mb-6 leading-[0.95]">
               Towns We Serve.
               <br />
-              <span className="text-background/70">Princeton and the Route 1 Corridor.</span>
+              <span className="text-background/70">Mercer County &amp; the Route 1 Corridor.</span>
             </h1>
             <p className="font-body text-lg md:text-xl text-background/85 max-w-2xl mb-10 border-l-4 border-background pl-5">
-              Ten towns across Mercer County and the neighboring edges of Middlesex and Somerset. Registered NJ home improvement contractor, bonded and insured. NJ HIC #13VH13918800.
+              Eleven towns across Mercer County and the neighboring edges of Middlesex and Somerset. Booking repairs in Princeton? Start on our{" "}
+              <Link to="/" className="underline decoration-2 underline-offset-4 text-background">
+                Princeton handyman page
+              </Link>
+              . NJ HIC #13VH13918800.
             </p>
             <a
               href="tel:6093038627"
@@ -77,35 +79,56 @@ const ServiceAreasPage = () => {
           </div>
         </section>
 
-        {/* Services by Location */}
+        {/* Dedicated Service Pages */}
         <section className="py-20 bg-muted heavy-border-b">
           <div className="w-full max-w-6xl mx-auto px-6 md:px-10">
             <div className="mb-12 pb-6 heavy-border-b">
-              <div className="brutalist-section-eyebrow">By Service and Town</div>
-              <h2 className="brutalist-headline text-3xl md:text-5xl text-foreground">Jump Straight to the Job</h2>
+              <div className="brutalist-section-eyebrow">Available Across Mercer County</div>
+              <h2 className="brutalist-headline text-3xl md:text-5xl text-foreground">Dedicated Service Pages</h2>
+              <p className="font-body text-base md:text-lg text-muted-foreground mt-3 max-w-2xl">
+                Every town above gets the same flat-rate pricing. Visit our dedicated pages for{" "}
+                <Link to="/drywall-repair" className="underline decoration-2 underline-offset-4 text-foreground">
+                  drywall repair
+                </Link>
+                ,{" "}
+                <Link to="/ceiling-repair" className="underline decoration-2 underline-offset-4 text-foreground">
+                  ceiling and popcorn repair
+                </Link>
+                ,{" "}
+                <Link to="/deck-fence-repair" className="underline decoration-2 underline-offset-4 text-foreground">
+                  deck and fence repair
+                </Link>
+                , doors, carpentry, and{" "}
+                <Link to="/handyman" className="underline decoration-2 underline-offset-4 text-foreground">
+                  $345 flat-rate punch-list visits
+                </Link>
+                .
+              </p>
             </div>
-            <div className="space-y-4">
-              {featuredServices.map((s) => (
-                <div key={s.slug} className="bento-card bg-background p-6">
-                  <h3 className="brutalist-headline text-lg md:text-xl text-foreground mb-2">{s.name}</h3>
-                  <p className="font-body text-sm text-muted-foreground mb-4 leading-relaxed">{s.description}</p>
-                  <div className="flex flex-wrap gap-2">
-                    {sortedLocations.slice(0, 6).map((loc) => (
-                      <Link
-                        key={`${s.slug}-${loc.slug}`}
-                        to={`/${s.slug}/${loc.slug}`}
-                        className="font-headline font-bold uppercase tracking-wider text-[10px] text-foreground border-2 border-foreground px-3 py-1 hover:bg-foreground hover:text-background transition-colors"
-                      >
-                        {loc.name}
-                      </Link>
-                    ))}
-                    {sortedLocations.length > 6 && (
-                      <span className="font-headline font-bold uppercase tracking-wider text-[10px] text-muted-foreground px-3 py-1">
-                        + {sortedLocations.length - 6} more
-                      </span>
-                    )}
-                  </div>
-                </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
+              <Link
+                to="/handyman"
+                className="bento-card bg-background p-5 flex items-center justify-between hover:bg-foreground hover:text-background transition-colors"
+              >
+                <span className="brutalist-headline text-base md:text-lg">$345 Flat-Rate Visit</span>
+                <ArrowRight className="h-4 w-4 flex-shrink-0" />
+              </Link>
+              <Link
+                to="/ceiling-repair"
+                className="bento-card bg-background p-5 flex items-center justify-between hover:bg-foreground hover:text-background transition-colors"
+              >
+                <span className="brutalist-headline text-base md:text-lg">Ceiling &amp; Popcorn Repair</span>
+                <ArrowRight className="h-4 w-4 flex-shrink-0" />
+              </Link>
+              {coreServices.map((s) => (
+                <Link
+                  key={s.slug}
+                  to={s.href}
+                  className="bento-card bg-background p-5 flex items-center justify-between hover:bg-foreground hover:text-background transition-colors"
+                >
+                  <span className="brutalist-headline text-base md:text-lg">{s.name}</span>
+                  <ArrowRight className="h-4 w-4 flex-shrink-0" />
+                </Link>
               ))}
             </div>
           </div>

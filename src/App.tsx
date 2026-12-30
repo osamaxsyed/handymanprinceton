@@ -12,6 +12,7 @@ import CommercialHandyman from "./pages/CommercialHandyman";
 import PropertyManagers from "./pages/PropertyManagers";
 import Carpentry from "./pages/Carpentry";
 import DrywallRepair from "./pages/DrywallRepair";
+import CeilingRepair from "./pages/CeilingRepair";
 import StorageSheds from "./pages/StorageSheds";
 import AboutPage from "./pages/AboutPage";
 import FAQPage from "./pages/FAQPage";
@@ -55,6 +56,7 @@ export const AppRoutes = () => (
           <Route path="/property-managers" element={<PropertyManagers />} />
           <Route path="/carpentry" element={<Carpentry />} />
           <Route path="/drywall-repair" element={<DrywallRepair />} />
+          <Route path="/ceiling-repair" element={<CeilingRepair />} />
           <Route path="/doors" element={<CoreServicePage slug="doors" />} />
           <Route path="/tv-mounting" element={<CoreServicePage slug="tv-mounting" />} />
           <Route path="/deck-fence-repair" element={<CoreServicePage slug="deck-fence-repair" />} />

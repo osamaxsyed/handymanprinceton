@@ -45,7 +45,7 @@
     "localContext": "Lawrence Township sits between Princeton and Trenton and also borders Ewing, Hamilton, Hopewell, and West Windsor. Its housing is split almost down the middle by age: the Census Bureau's American Community Survey (2020-2024 5-year estimates) puts the median year built at 1979, with 51% of homes built before 1980 and 14% built in 2000 or later. About two thirds of homes (67%) are owner-occupied. A split like that gives two kinds of lists: on the older houses, doors that have shifted, worn weatherstripping, and trim that needs a matching piece; on the newer ones, builder fixtures, deck boards, and grout. One note, since people ask: additions and remodels are general contractor work, and we do not take them. We do the repairs, at one flat price agreed before we start.",
     "priority": 0.85,
     "county": "Mercer County",
-    "nearby": ["princeton", "west-windsor"]
+    "nearby": ["hopewell-township", "west-windsor"]
   },
   {
     "slug": "montgomery",
@@ -64,12 +64,24 @@
     "name": "Pennington",
     "state": "NJ",
     "zipCodes": ["08534"],
-    "description": "Flat-rate handyman repairs for Pennington Borough and the surrounding Hopewell Township streets that share the 08534 ZIP.",
-    "neighborhoods": ["Main Street", "Brookside", "Curlis Lake", "Hopewell Township (08534)"],
-    "localContext": "Pennington is a small borough with a Main Street of Victorians and Colonial Revivals, ringed by 1960s through 1990s neighborhoods like Brookside and the Hopewell Township streets that share the ZIP. The borough houses give us the careful jobs: casing and stair parts worth repairing rather than replacing, plaster cracks, and old doors tuned rather than tossed. The newer streets give us decks, fences, fixtures, and drywall. We stay on the repair side of the line here; exterior changes in the historic district are the borough's call, and we do not do renovations anyway. We price it like every other town: one number, agreed before we start.",
+    "description": "Flat-rate handyman repairs for Pennington Borough homes along Main Street, Brookside, and Curlis Lake.",
+    "neighborhoods": ["Main Street", "Brookside", "Curlis Lake", "South Main Street"],
+    "localContext": "Pennington is a small borough with a Main Street of Victorians and Colonial Revivals, ringed by 1960s through 1990s neighborhoods like Brookside and the Curlis Lake streets. The borough houses give us the careful jobs: casing and stair parts worth repairing rather than replacing, plaster cracks, and old doors tuned rather than tossed. The newer streets give us decks, fences, fixtures, and drywall. We stay on the repair side of the line here; exterior changes in the historic district are the borough's call, and we do not do renovations anyway. We price it like every other town: one number, agreed before we start.",
     "priority": 0.8,
     "county": "Mercer County",
-    "nearby": ["lawrence-township", "princeton"]
+    "nearby": ["hopewell-township", "lawrence-township"]
+  },
+  {
+    "slug": "hopewell-township",
+    "name": "Hopewell Township",
+    "state": "NJ",
+    "zipCodes": ["08560", "08534", "08525"],
+    "description": "Flat-rate handyman repairs for Hopewell Township homes in Titusville, Washington Crossing, Brandon Farms, Harbourton, Woodsville, and Mount Rose.",
+    "neighborhoods": ["Titusville", "Washington Crossing", "Brandon Farms", "Harbourton", "Woodsville", "Mount Rose"],
+    "localContext": "Hopewell Township spans the open valley west of Princeton and north of Ewing, from riverfront homes along Route 29 in Titusville and Washington Crossing to older farmhouses and rural colonials around Harbourton, Woodsville, and Mount Rose, plus the newer single-family and townhome streets of Brandon Farms near Pennington. Older properties bring plaster cracks, settled wood doors, weathered exterior trim, and drafty sweeps; newer subdivisions need builder-grade fixture swaps, deck boards, ceiling patches, and drywall touch-ups. Every job gets the same rule: $345 minimum for small lists or one written price before work starts.",
+    "priority": 0.85,
+    "county": "Mercer County",
+    "nearby": ["pennington", "lawrence-township"]
   },
   {
     "slug": "south-brunswick",

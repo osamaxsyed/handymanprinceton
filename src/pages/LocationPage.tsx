@@ -24,9 +24,21 @@ const renderLinks = (text: string) =>
   text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
     const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     return m ? (
-      <Link key={i} to={m[2]} className="underline decoration-2 underline-offset-4 text-foreground hover:opacity-70">
-        {m[1]}
-      </Link>
+      m[2].startsWith("http") ? (
+        <a
+          key={i}
+          href={m[2]}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline decoration-2 underline-offset-4 text-foreground hover:opacity-70"
+        >
+          {m[1]}
+        </a>
+      ) : (
+        <Link key={i} to={m[2]} className="underline decoration-2 underline-offset-4 text-foreground hover:opacity-70">
+          {m[1]}
+        </Link>
+      )
     ) : (
       part
     );
@@ -55,12 +67,25 @@ const LocationPage = () => {
   const depth = (townDepth as Record<string, TownDepth>)[locationData.slug];
   const isHomeTown = locationData.slug === "princeton";
 
-  const pageTitle = isHomeTown
-    ? "Princeton Neighborhoods, ZIP Codes & Local Housing Guide"
-    : `Handyman in ${locationData.name}, NJ | $345 Flat-Rate Visit | Princeton Handyman`;
-  const pageDescription = isHomeTown
-    ? "Local housing context, ZIP codes (08540, 08542, 08544), and NJ maintenance rules for Princeton homes. Book flat-rate repairs on our main page."
-    : `Licensed handyman for ${locationData.name} homes: doors, drywall, fixtures, decks, tile and the rest of the list. One flat $345 visit, price settled before we start. NJ HIC #13VH13918800. Text (609) 303-8627.`;
+  const townSeoOverrides: Record<string, { title: string; description: string }> = {
+    princeton: {
+      title: "Princeton Neighborhoods, ZIP Codes & Local Housing Guide",
+      description:
+        "Local housing context, ZIP codes (08540, 08542, 08544), and NJ maintenance rules for Princeton homes. Book flat-rate repairs on our main page.",
+    },
+    "hopewell-township": {
+      title: "Handyman in Hopewell Township, NJ | $345 Flat-Rate Visit",
+      description:
+        "Licensed handyman in Hopewell Township, NJ (Titusville, Brandon Farms & 08560/08534). Doors, drywall, decks & punch lists from $345. NJ HIC #13VH13918800.",
+    },
+  };
+
+  const pageTitle =
+    townSeoOverrides[locationData.slug]?.title ??
+    `Handyman in ${locationData.name}, NJ | $345 Flat-Rate Visit`;
+  const pageDescription =
+    townSeoOverrides[locationData.slug]?.description ??
+    `Licensed handyman in ${locationData.name}, NJ for doors, drywall, fixtures, decks & punch lists. $345 flat-rate visit, 1-yr warranty. NJ HIC #13VH13918800.`;
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -124,8 +149,20 @@ const LocationPage = () => {
               )}
             </h1>
             <p className="font-body text-lg md:text-xl text-background/85 max-w-2xl mb-10 border-l-4 border-background pl-5">
-              <Link to="/" className="underline decoration-2 underline-offset-4 text-inherit">Princeton Handyman</Link> serves {locationData.name} with flat-rate repairs.{" "}
-              {locationData.description}
+              {isHomeTown ? (
+                <>
+                  Looking to book a flat-rate{" "}
+                  <Link to="/" className="underline decoration-2 underline-offset-4 text-inherit">
+                    handyman in Princeton
+                  </Link>
+                  ? Start on our main page for services and quotes. This guide covers Princeton neighborhoods, ZIP codes, and local housing rules.
+                </>
+              ) : (
+                <>
+                  Flat-rate home repairs in {locationData.name}, NJ by Central Jersey Home Services LLC (NJ HIC #13VH13918800).{" "}
+                  {locationData.description}
+                </>
+              )}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="#quote" className="brutalist-cta bg-background text-foreground border-background/30">
@@ -176,6 +213,7 @@ const LocationPage = () => {
               {[
                 { to: "/handyman", name: "Handyman Visit", desc: "Two hours of general repairs for one flat $345. Send the whole list, not just the worst item." },
                 { to: "/drywall-repair", name: "Drywall Repair", desc: "Holes, settling cracks, ceiling stains, and full sheets, finished so the patch does not show." },
+                { to: "/ceiling-repair", name: "Ceiling & Popcorn Repair", desc: "Water-damaged ceilings, sagging drywall, plaster cracks, and popcorn texture patching." },
                 { to: "/doors", name: "Doors & Locks", desc: "New doors in the frame you already have, sticking doors tuned, deadbolts and keypad locks fitted." },
                 { to: "/carpentry", name: "Carpentry & Trim", desc: "Casing, baseboard, built-in shelving, loose banisters, and rotted exterior wood cut out and rebuilt." },
                 { to: "/tv-mounting", name: "TV Mounting & Assembly", desc: "TVs anchored into framing, flat-pack furniture built, mirrors and blinds hung straight." },
@@ -215,6 +253,19 @@ const LocationPage = () => {
               <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-8">
                 {locationData.localContext}
               </p>
+              {locationData.slug === "pennington" && (
+                <p className="font-body text-base text-muted-foreground leading-relaxed mb-8 border-l-4 border-foreground pl-4">
+                  Live outside Pennington Borough in Titusville, Washington Crossing, Brandon Farms,
+                  or rural 08534? See our dedicated{" "}
+                  <Link
+                    to="/service-areas/hopewell-township"
+                    className="underline decoration-2 underline-offset-4 text-foreground"
+                  >
+                    Hopewell Township handyman page
+                  </Link>
+                  .
+                </p>
+              )}
               <div className="flex flex-wrap gap-2">
                 {locationData.neighborhoods.map((n: string) => (
                   <span key={n} className="font-headline font-bold uppercase tracking-wider text-[10px] text-foreground border-2 border-foreground px-3 py-1">

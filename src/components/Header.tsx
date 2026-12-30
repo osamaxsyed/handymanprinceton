@@ -22,6 +22,7 @@ const Header = () => {
     { group: "Core Services" },
     { name: "Handyman Visit", href: "/handyman" },
     { name: "Drywall Repair", href: "/drywall-repair" },
+    { name: "Ceiling & Popcorn Repair", href: "/ceiling-repair" },
     { name: "Doors & Locks", href: "/doors" },
     { name: "Carpentry & Trim", href: "/carpentry" },
     { name: "TV Mounting & Assembly", href: "/tv-mounting" },

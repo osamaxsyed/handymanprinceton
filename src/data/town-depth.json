@@ -123,7 +123,8 @@
         "title": "No Permit for Like-for-Like Work",
         "body": [
           "The state construction code, at N.J.A.C. 5:23-2.7, lists ordinary maintenance that one- and two-family homes can have done without a permit. Painting, trim, new flooring material, drywall or plaster repair under 25% of a wall area, replacing a door in its existing opening, cabinets and bathroom accessories, like-for-like repairs to non-structural deck and porch parts, and replacing a faucet, toilet, switch, receptacle, or light fixture with a similar one all fall in that category.",
-          "Everything we do in Lawrence stays inside it. New circuits, relocated plumbing, structural changes, and additions go through the township's construction office for permits, and those are jobs for licensed trades and general contractors."
+          "Everything we do in Lawrence stays inside it. New circuits, relocated plumbing, structural changes, and additions go through the township's construction office for permits, and those are jobs for licensed trades and general contractors.",
+          "We also stay off steep roofs and leave masonry flues to specialists: while we clear standard laundry dryer vents and repair interior ceiling stains once a leak is stopped, chimney sweeps, flashing leaks, masonry repairs, and NJ chimney certifications in Mercer County belong to a dedicated specialist like [Hamilton Chimney Repair](https://hamiltonchimneyrepair.com/)."
         ]
       },
       {
@@ -404,5 +405,62 @@
       }
     ],
     "sources": "Sources: Census Bureau, American Community Survey 2020-2024 5-year estimates (East Windsor township and Mercer County housing); Wikipedia, East Windsor, New Jersey (history, geography, Twin Rivers, census counts); N.J.A.C. 5:23-2.7; EPA RRP rule, 40 CFR 745; N.J.S.A. 56:8-151 and N.J.A.C. 13:45A-16.2; HomeGuide, Handyman Prices (Aug 2023) and Drywall Repair Cost (Oct 2025), national figures."
+  },
+  "hopewell-township": {
+    "sections": [
+      {
+        "eyebrow": "Hopewell Valley Housing",
+        "title": "River Homes, Farmhouses, and Brandon Farms",
+        "body": [
+          "Hopewell Township covers more than fifty square miles of western Mercer County, wrapping completely around Pennington Borough and Hopewell Borough and bordering Princeton, Lawrence Township, and Ewing. Because the township grew in distinct waves, one street can hold an older stone or wood farmhouse around Harbourton, Woodsville, or Mount Rose while another holds 1990s colonials and townhomes in Brandon Farms or Delaware River houses along Route 29 in Titusville and Washington Crossing.",
+          "That mix means two very different repair lists. Older Hopewell Valley homes call for careful fitting—settled wood doors planed and rehung, plaster walls and ceilings repaired cleanly, weathered exterior trim rebuilt, and drafty sweeps replaced before winter. Newer homes in Brandon Farms and along the Pennington corridor usually bring first-generation builder fixtures ready for a swap, deck boards and stair treads, drywall nail pops, and bathroom caulk and grout renewal."
+        ]
+      },
+      {
+        "eyebrow": "Common Jobs",
+        "title": "What Hopewell Township Homeowners Book Most",
+        "body": [
+          "Most visits bundle several repairs into one trip so you are not calling four separate trades out to Hopewell Valley:"
+        ],
+        "items": [
+          "[Doors and locks](/doors): rubbing interior doors, storm doors, weatherstripping, sweeps, and keypad deadbolts",
+          "[Drywall and plaster repair](/drywall-repair): settling cracks, doorknob holes, and older plaster patched flush",
+          "[Ceiling and popcorn ceiling repair](/ceiling-repair): water-stained ceiling cutouts, sagging seams, and texture blending",
+          "[Deck and fence repair](/deck-fence-repair): soft boards, loose railings, stair treads, staining, and fence gates",
+          "[Carpentry and trim](/carpentry): exterior wood rot cut out and rebuilt, casing, baseboard, shelving, and cabinet hinges",
+          "[Fixture swaps](/fixture-swaps): faucets, toilets, light fixtures, switches, and ceiling fans on fan-rated boxes",
+          "[Tile, grout, and caulk](/tile-grout-caulk) and [home maintenance](/home-maintenance): shower caulk, dryer vents, screens, and squeaky floors"
+        ]
+      },
+      {
+        "eyebrow": "Permits & Older Homes",
+        "title": "Ordinary Maintenance, Well/Septic Notes, and Pre-1978 Paint",
+        "body": [
+          "Under New Jersey's Uniform Construction Code (N.J.A.C. 5:23-2.7), ordinary maintenance in a one- or two-family house requires no permit: painting, drywall or plaster repair covering less than 25% of a wall area, doors replaced in the same opening, trim, like-material repairs to non-structural deck and porch parts, and like-for-like swaps of faucets, toilets, switches, and light fixtures. Structural changes, additions, new circuits, or relocated plumbing go through the Hopewell Township construction office with a permit and the appropriate licensed trade.",
+          "Many properties outside the sewered corridors in Titusville, Harbourton, and Mount Rose are on private well and septic; that does not change our flat pricing, and we confirm main shutoff locations before any faucet or toilet swap. For houses built before 1978, EPA's Renovation, Repair and Painting rule (40 CFR 745) applies when work disturbs more than 6 square feet of painted surface per room inside or 20 square feet outside—mention your home's age when sending photos so we confirm scope up front."
+        ]
+      },
+      {
+        "eyebrow": "Pricing",
+        "title": "Flat Pricing for Hopewell Township Jobs",
+        "body": [
+          "Our pricing is the same across every ZIP code in Hopewell Township (08560, 08534, and 08525): small jobs carry a $345 flat-rate minimum covering up to 2 hours of work, and anything larger gets one written price for the whole job before we begin, with materials quoted up front.",
+          "Under New Jersey's Contractors' Registration Act (N.J.S.A. 56:8-151 and N.J.A.C. 13:45A-16.2), any home improvement job over $500 includes a signed written contract with start and completion dates, total price, and our registration number (NJ HIC #13VH13918800), with a three-business-day right to cancel."
+        ]
+      }
+    ],
+    "faqEyebrow": "Hopewell Township Questions",
+    "faqTitle": "Questions From Hopewell Township Owners",
+    "faqs": [
+      {
+        "question": "My mailing address says Titusville, Pennington, or Lambertville—do you cover Hopewell Township?",
+        "answer": "Yes. Parts of Hopewell Township use Titusville (08560), Pennington (08534), Hopewell (08525), or Lambertville-area mailing addresses. If your home is in Hopewell Township, our standard $345 flat-rate minimum and written-quote process on the [handyman page](/handyman) apply."
+      },
+      {
+        "question": "Do you work in Brandon Farms townhomes as well as detached Hopewell Township houses?",
+        "answer": "Yes. Inside a Brandon Farms townhome or condo we handle doors, drywall, ceiling repairs, tile and caulk, TV mounting, and like-for-like fixture swaps. For exterior items like storm doors or decks, check your association rules before booking."
+      }
+    ],
+    "sources": "Sources: N.J.A.C. 5:23-2.7 (NJ UCC ordinary maintenance); EPA RRP rule, 40 CFR 745; N.J.S.A. 56:8-151 and N.J.A.C. 13:45A-16.2 (NJ home improvement contracts)."
   }
 }

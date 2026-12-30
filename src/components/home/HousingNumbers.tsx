@@ -59,6 +59,7 @@ const HousingNumbers = () => (
           <p>
             Princeton also has a hot-summer humid continental climate, and the county sits in hardiness zones 6b and 7a. Seasonal swings like that tend to show up as doors that bind in humid months and exterior wood that needs attention after winter, though every house behaves a little differently. For the details on individual towns, see{" "}
             <Link to="/service-areas/princeton" className="text-primary underline">Princeton</Link>,{" "}
+            <Link to="/service-areas/hopewell-township" className="text-primary underline">Hopewell Township</Link>,{" "}
             <Link to="/service-areas/lawrence-township" className="text-primary underline">Lawrence Township</Link>,{" "}
             <Link to="/service-areas/west-windsor" className="text-primary underline">West Windsor</Link>,{" "}
             <Link to="/service-areas/robbinsville" className="text-primary underline">Robbinsville</Link>, and{" "}
